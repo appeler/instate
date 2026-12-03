@@ -3,7 +3,7 @@
 [![CI](https://github.com/appeler/instate/actions/workflows/ci.yml/badge.svg)](https://github.com/appeler/instate/actions/workflows/ci.yml)
 [![image](https://img.shields.io/pypi/v/instate.svg)](https://pypi.org/project/instate)
 [![Documentation](https://github.com/appeler/instate/actions/workflows/docs.yml/badge.svg)](https://github.com/appeler/instate/actions/workflows/docs.yml)
-[![image](https://static.pepy.tech/badge/instate)](https://pepy.tech/project/instate)
+[![image](https://static.pepy.tech/badge/instate)](https://pepy.tech/projects/instate)
 [![Models](https://img.shields.io/badge/%F0%9F%A4%97-models-yellow)](https://huggingface.co/gojiberries/instate)
 
 Instate looks up electoral-roll surname shares across 35 states and union
@@ -287,10 +287,16 @@ Conduct](https://www.contributor-covenant.org/version/1/4/code-of-conduct/).
 The package is released under the [MIT
 License](https://opensource.org/licenses/MIT).
 
-## Adjacent repositories
+<!-- adjacent:start -->
+
+## 🔗 Adjacent Repositories
 
 - [appeler/naampy](https://github.com/appeler/naampy) — Infer Sociodemographic Characteristics from Names Using Indian Electoral Rolls
-- [appeler/ethnicolr2](https://github.com/appeler/ethnicolr2) — Ethnicolr implementation with new models in pytorch
-- [appeler/parsernaam](https://github.com/appeler/parsernaam) — AI name parsing. Predict first or last name using a DL model.
-- [appeler/ethnicolor](https://github.com/appeler/ethnicolor) — Race and Ethnicity based on name using data from census, voter reg. files, etc.
-- [appeler/ethnicolr](https://github.com/appeler/ethnicolr) — Predict Race and Ethnicity Based on the Sequence of Characters in a Name
+- [appeler/outkast](https://github.com/appeler/outkast) — Using data from over 140M+ Indians from the SECC 2011, we map last names to caste \(SC, ST, Other\)
+- [appeler/ethnicolr](https://github.com/appeler/ethnicolr) — Canonical package for name-based race and ethnicity estimates using Census, voter-file, and Wikipedia/Wikidata models.
+- [appeler/pranaam](https://github.com/appeler/pranaam) — pranaam: predict religion based on name
+- [appeler/ethnicolr2](https://github.com/appeler/ethnicolr2) — Maintenance-only preservation of legacy name-based race and ethnicity models. Use appeler/ethnicolr for new projects.
+
+_Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
+
+<!-- adjacent:end -->
