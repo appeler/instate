@@ -30,7 +30,7 @@ classifiers = [
 
 dependencies = [
   "pandas>=2.2.3",
-  "pyarrow>=18.0.0",
+  "pyarrow>=26.0.1",
   "numpy>=2.1.0,<3.0.0",
   "torch>=2.5.0",
   "huggingface-hub>=1.27.0",
