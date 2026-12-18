@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "instate"
 version = "3.6.0"
-description = "Calibrated state and language composition estimates for Indian surnames"
+description = "Estimate the Indian state and language composition associated with a surname, from electoral rolls"
 readme = "README.md"
 requires-python = ">=3.13"
 license = "MIT"
@@ -25,7 +25,8 @@ classifiers = [
   "Programming Language :: Python :: 3.13",
   "Topic :: Scientific/Engineering :: Information Analysis",
   "Topic :: Software Development :: Libraries :: Python Modules",
-  "Topic :: Utilities"
+  "Topic :: Utilities",
+  "Intended Audience :: Science/Research"
 ]
 
 dependencies = [
@@ -80,6 +81,8 @@ docs = [
 "Homepage" = "https://github.com/appeler/instate"
 "Repository" = "https://github.com/appeler/instate"
 "Bug Tracker" = "https://github.com/appeler/instate/issues"
+Documentation = "https://appeler.github.io/instate/"
+Changelog = "https://github.com/appeler/instate/blob/main/CHANGELOG.md"
 
 # Ruff configuration
 [tool.ruff]
