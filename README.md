@@ -1,4 +1,6 @@
+<!-- py-canon:title:start -->
 # instate: state and language composition estimates for Indian surnames
+<!-- py-canon:title:end -->
 
 [![CI](https://github.com/appeler/instate/actions/workflows/ci.yml/badge.svg)](https://github.com/appeler/instate/actions/workflows/ci.yml)
 [![image](https://img.shields.io/pypi/v/instate.svg)](https://pypi.org/project/instate)
