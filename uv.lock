@@ -772,11 +772,11 @@ test = [
 [package.metadata]
 requires-dist = [
     { name = "huggingface-hub", specifier = ">=2.7.0" },
-    { name = "numpy", specifier = ">=2.1.0,<3.0.0" },
-    { name = "pandas", specifier = ">=2.2.3" },
+    { name = "numpy", specifier = ">=2.3.2,<3.0.0" },
+    { name = "pandas", specifier = ">=2.3.3" },
     { name = "pyarrow", specifier = ">=26.0.1" },
     { name = "safetensors", specifier = ">=0.8.0" },
-    { name = "torch", specifier = ">=2.5.0" },
+    { name = "torch", specifier = ">=2.9.0" },
 ]
 
 [package.metadata.requires-dev]
