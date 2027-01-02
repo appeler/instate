@@ -60,7 +60,7 @@ roll-recovery = [
 ]
 test = [
     { include-group = "roll-recovery" },
-    "rapidfuzz>=3.14.6",
+    "rapidfuzz>=4.0.1",
     "click>=8",
     "duckdb>=1.5.3",
     "pytest>=8",
