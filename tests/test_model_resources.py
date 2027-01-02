@@ -1,12 +1,15 @@
 """Contracts for model resolution from Hugging Face."""
 
-from pathlib import Path
+from typing import TYPE_CHECKING
 from unittest.mock import patch
 
 import pytest
 
 from instate import _resources
 from instate._resources import HF_REPO, HF_REVISION, resolve_model
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 
 def test_local_model_override_avoids_the_network(

@@ -7,7 +7,7 @@ name = "instate"
 version = "3.6.0"
 description = "Estimate the Indian state and language composition associated with a surname, from electoral rolls"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 license = "MIT"
 license-files = ["LICENSE"]
 
@@ -22,7 +22,6 @@ keywords = ["surname", "electoral rolls", "state composition", "language composi
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
-  "Programming Language :: Python :: 3.13",
   "Topic :: Scientific/Engineering :: Information Analysis",
   "Topic :: Software Development :: Libraries :: Python Modules",
   "Topic :: Utilities",
@@ -30,10 +29,10 @@ classifiers = [
 ]
 
 dependencies = [
-  "pandas>=2.2.3",
+  "pandas>=2.3.3",
   "pyarrow>=26.0.1",
-  "numpy>=2.1.0,<3.0.0",
-  "torch>=2.5.0",
+  "numpy>=2.3.2,<3.0.0",
+  "torch>=2.9.0",
   "huggingface-hub>=2.7.0",
   "safetensors>=0.8.0",
 ]
@@ -87,7 +86,7 @@ Changelog = "https://github.com/appeler/instate/blob/main/CHANGELOG.md"
 # Ruff configuration
 [tool.ruff]
 line-length = 88
-target-version = "py313"
+target-version = "py314"
 exclude = [
     ".git",
     "__pycache__",
@@ -144,6 +143,8 @@ xfail_strict = true
 # https://github.com/pymupdf/PyMuPDF/issues/4392
 filterwarnings = [
     "error",
+    # PyMuPDF 1.28.2 imports typing.ByteString on Python 3.15.
+    "ignore:.*typing.ByteString.*:DeprecationWarning:pymupdf",
     "ignore:builtin type (SwigPyPacked|SwigPyObject|swigvarlink) has no __module__ attribute:DeprecationWarning",
 ]
 [tool.coverage.run]
