@@ -7,7 +7,7 @@ name = "instate"
 version = "3.6.0"
 description = "Estimate the Indian state and language composition associated with a surname, from electoral rolls"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 license = "MIT"
 license-files = ["LICENSE"]
 
@@ -22,7 +22,6 @@ keywords = ["surname", "electoral rolls", "state composition", "language composi
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
-  "Programming Language :: Python :: 3.13",
   "Topic :: Scientific/Engineering :: Information Analysis",
   "Topic :: Software Development :: Libraries :: Python Modules",
   "Topic :: Utilities",
@@ -87,7 +86,7 @@ Changelog = "https://github.com/appeler/instate/blob/main/CHANGELOG.md"
 # Ruff configuration
 [tool.ruff]
 line-length = 88
-target-version = "py313"
+target-version = "py314"
 exclude = [
     ".git",
     "__pycache__",
